@@ -1,0 +1,204 @@
+{
+  "treinos": {
+    "A": {
+      "nome": "PEITO + OMBRO (frente e lateral)",
+      "exercicios": [
+        {
+          "nome": "Supino reto",
+          "alternativas": ["barra", "máquina", "Chest press"],
+          "series": 4,
+          "repeticoes": "6-8",
+          "observacoes": ""
+        },
+        {
+          "nome": "Supino inclinado",
+          "alternativas": ["halteres", "barra"],
+          "series": 3,
+          "repeticoes": "8-10",
+          "observacoes": ""
+        },
+        {
+          "nome": "Crucifixo",
+          "alternativas": ["peck-deck", "halteres"],
+          "series": 3,
+          "repeticoes": "12-15",
+          "observacoes": ""
+        },
+        {
+          "nome": "Desenvolvimento de ombros",
+          "alternativas": ["barra", "halter"],
+          "series": 3,
+          "repeticoes": "6-8",
+          "observacoes": ""
+        },
+        {
+          "nome": "Elevação lateral",
+          "alternativas": ["cabo unilateral"],
+          "series": 4,
+          "repeticoes": "12-15",
+          "observacoes": "Última série pode ser drop-set (Carga 12 reps - 20% - 20% até a falha)"
+        }
+      ]
+    },
+    "B": {
+      "nome": "PERNAS + GLÚTEO",
+      "exercicios": [
+        {
+          "nome": "Agachamento smith",
+          "alternativas": ["Hack squat"],
+          "series": 4,
+          "repeticoes": "6-8",
+          "observacoes": ""
+        },
+        {
+          "nome": "Leg press 45°",
+          "alternativas": [],
+          "series": 3,
+          "repeticoes": "8-10",
+          "observacoes": ""
+        },
+        {
+          "nome": "Cadeira extensora",
+          "alternativas": [],
+          "series": 3,
+          "repeticoes": "12-15",
+          "observacoes": ""
+        },
+        {
+          "nome": "Glute-ham",
+          "alternativas": ["Kettlebell deadlift", "Levantamento terra romeno (RDL)"],
+          "series": 3,
+          "repeticoes": "8-10",
+          "observacoes": ""
+        },
+        {
+          "nome": "Mesa flexora",
+          "alternativas": ["Flexora em pé", "Flexora sentada", "Máquina de Glúteo"],
+          "series": 3,
+          "repeticoes": "10-12",
+          "observacoes": ""
+        },
+        {
+          "nome": "Hip thrust",
+          "alternativas": ["Glute bridge"],
+          "series": 2,
+          "repeticoes": "10-12",
+          "observacoes": "Glute bridge posso fazer em casa"
+        }
+      ]
+    },
+    "C": {
+      "nome": "COSTAS + OMBRO POSTERIOR + ABDÔMEN",
+      "exercicios": [
+        {
+          "nome": "Puxada na frente (pulldown)",
+          "alternativas": ["Barra fixa", "barra fixa pegada neutra/supinada", "remada máquina alta"],
+          "series": 4,
+          "repeticoes": "6-8",
+          "observacoes": "Quando tiver + resistencia na barra"
+        },
+        {
+          "nome": "Remada curvada (barra)",
+          "alternativas": ["T-bar", "remada apoiada no banco", "remada máquina (Hammer)"],
+          "series": 3,
+          "repeticoes": "6-8",
+          "observacoes": ""
+        },
+        {
+          "nome": "Remada unilateral halter",
+          "alternativas": ["remada cavalinho unilateral"],
+          "series": 3,
+          "repeticoes": "8-10/lado",
+          "observacoes": ""
+        },
+        {
+          "nome": "Pulldown reto (serração/pullover)",
+          "alternativas": ["pullover com halter no banco", "máquina pullover"],
+          "series": 3,
+          "repeticoes": "12-15",
+          "observacoes": ""
+        },
+        {
+          "nome": "Ombro posterior (face pull/peck-deck inv.)",
+          "alternativas": ["elevação posterior com halteres"],
+          "series": "3-4",
+          "repeticoes": "12-15",
+          "observacoes": ""
+        },
+        {
+          "nome": "Crunch máquina",
+          "alternativas": ["Crunch no cabo", "crunch no solo"],
+          "series": 3,
+          "repeticoes": "12-15",
+          "observacoes": ""
+        },
+        {
+          "nome": "Prancha",
+          "alternativas": ["prancha lateral"],
+          "series": 3,
+          "repeticoes": "30-45s",
+          "observacoes": ""
+        }
+      ]
+    },
+    "D": {
+      "nome": "BÍCEPS + TRÍCEPS + ANTEBRAÇO",
+      "exercicios": [
+        {
+          "nome": "Rosca direta (barra)",
+          "alternativas": ["barra W", "máquina Scott"],
+          "series": 3,
+          "repeticoes": "6-8",
+          "observacoes": ""
+        },
+        {
+          "nome": "Rosca alternada (halteres)",
+          "alternativas": ["Scott com halteres", "rosca concentrada"],
+          "series": 3,
+          "repeticoes": "8-10",
+          "observacoes": ""
+        },
+        {
+          "nome": "Rosca martelo",
+          "alternativas": ["martelo cross-body", "corda na polia"],
+          "series": 3,
+          "repeticoes": "10-12",
+          "observacoes": ""
+        },
+        {
+          "nome": "Tríceps testa",
+          "alternativas": ["tríceps francês"],
+          "series": 3,
+          "repeticoes": "8-10",
+          "observacoes": ""
+        },
+        {
+          "nome": "Tríceps corda (polia)",
+          "alternativas": ["barra V", "kickback com halter"],
+          "series": 3,
+          "repeticoes": "12-15",
+          "observacoes": ""
+        },
+        {
+          "nome": "Paralelas assistidas",
+          "alternativas": ["tríceps banco", "supino fechado", "máquina de mergulho assistida"],
+          "series": 2,
+          "repeticoes": "até cansar",
+          "observacoes": ""
+        },
+        {
+          "nome": "Antebraço",
+          "alternativas": ["rosca inversa", "farmer's walk", "rosca de punho"],
+          "series": "2-3",
+          "repeticoes": "variado",
+          "observacoes": "Escolher até 2 exercícios"
+        }
+      ]
+    }
+  },
+  "configuracoes": {
+    "descanso_geral": "60-120s",
+    "descanso_bracos": "60-90s"
+  }
+}
+
